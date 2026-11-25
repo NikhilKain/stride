@@ -19,7 +19,7 @@
 <body>
 
 <h1>Stride — Privacy Policy</h1>
-<p class="muted">Last updated: 19 November 2026</p>
+<p class="muted">Last updated: 25 November 2026</p>
 
 <p>Stride (“the app”) is a step-counter and fitness-tracking application published by
 Vythera (“we”, “us”). This policy explains what data the app processes, why, and the
@@ -27,7 +27,7 @@ choices you have. We designed Stride to keep your fitness data on your device by
 
 <h2>1. Summary</h2>
 <ul>
-  <li>Your <strong>step, distance, calorie and walk data stays on your device.</strong> We do not upload it to us or sell it.</li>
+  <li>Your fitness data stays on your device by default. Optional Friends challenges send the daily step totals you choose to share. We do not sell your fitness data.</li>
   <li>The app uses <strong>Google Analytics for Firebase</strong> to collect anonymous, aggregated usage statistics so we can improve it.</li>
   <li>It also sends an <strong>anonymous usage count</strong> (a random device code, phone model, Android and app version, and country) so we know how many phones use Stride.</li>
   <li>Premium is a one-time purchase processed by <strong>Google Play Billing</strong>. We never see your card or payment details.</li>
@@ -38,10 +38,26 @@ choices you have. We designed Stride to keep your fitness data on your device by
 <p>Stride reads your step count from your device’s hardware step-counter sensor and,
 if you grant permission, from <strong>Health Connect</strong> (steps, distance, and total
 calories). This data is used to display your daily activity, streaks, goals and history.
-It is stored <strong>locally on your device</strong> and is not transmitted to us.</p>
+It is stored <strong>locally on your device</strong>. Sharing steps in a Friends challenge requires your confirmation.</p>
 <p>Health Connect access is optional. You can grant or revoke it at any time in the
 Health Connect settings on your device. If you revoke it, Stride falls back to the
 on-device step sensor.</p>
+
+<h3>Optional Friends challenges</h3>
+<p>When you create or join a challenge, Stride sends your chosen nickname, the
+challenge name or invite code, and a random membership credential to our challenge
+service on Cloudflare. The service stores a hash of the credential. Cloudflare uses
+connection IP addresses to rate-limit requests. We keep those addresses out of
+challenge records.</p>
+<p>When you tap <strong>Share my steps</strong> and confirm, Stride sends the dates
+and daily step totals saved for that challenge. These totals may include steps from
+Health Connect if you use it as a source. The host and people who join the challenge
+can see members’ nicknames and shared totals. Only send the invite code or link to
+people you want in the challenge. Location, routes, distance, calories and step
+history outside the challenge stay on your device.</p>
+<p>Leaving removes your membership and shared steps. The host can end the
+challenge and delete its entries. Rooms and the record of who qualified for a bonus
+freeze are automatically removed about 30 days after the challenge ends.</p>
 
 <h2>3. Location (Premium walk tracking)</h2>
 <p>If you use the optional Premium “Walk” feature, Stride uses your device location
@@ -99,13 +115,15 @@ whether the purchase is active. We do not receive or store your payment informat
   <li><code>ACCESS_FINE/COARSE_LOCATION</code>, <code>FOREGROUND_SERVICE_LOCATION</code> — optional, only for Premium walk tracking.</li>
   <li><code>POST_NOTIFICATIONS</code>, foreground-service permissions — to show the live step notification and count steps in the background.</li>
   <li><code>SYSTEM_ALERT_WINDOW</code> — optional, for the floating step “island” overlay.</li>
-  <li><code>INTERNET</code> — for analytics, the anonymous usage count, map tiles, and Play Billing.</li>
+  <li><code>INTERNET</code> — for analytics, the anonymous usage count, map tiles, Play Billing, and optional Friends challenges.</li>
   <li><code>com.android.vending.BILLING</code> — for the Premium purchase.</li>
 </ul>
 
 <h2>8. Data retention and deletion</h2>
-<p>Your fitness data lives on your device. <strong>Uninstalling the app deletes all of it.</strong>
-You can also export or clear your data from within the app’s settings. Analytics data is
+<p>You can export or clear your local data in Stride’s settings. Uninstalling Stride
+removes its local data from the device. To remove any totals you shared to a Friends
+challenge sooner than the automatic expiry, leave the challenge before uninstalling.
+Analytics data is
 retained by Google according to your Firebase configuration; you can limit ad/analytics
 identifiers through your device settings. Usage-count records are kept on our server until
 we delete them; they hold no name, contact details or fitness data.</p>
